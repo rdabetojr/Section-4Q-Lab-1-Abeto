@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+	<head>
+		<title>Checkout Calculator</title>
+		<meta name="viewport"
+			content="width=device-width, initial-scale=1.0">
+		<meta charset="UTF-8">
+		<meta name="Abeto" content="VHS">
+
+	</head>
+	<body>
+		<form name="checkout-calc" action="checkout.html" onsubmit="return validateUsername()">
+            <label for="username">Username:</label>
+            <input type="text" name="username" id="username" required>
+            <br><br>
+
+            <label for="apple">How much apple?(1$):</label>
+            <input type="number" name="apple" id="apple" required>
+            <br><br>
+
+            <label for="orange">How much orange?(1$):</label>
+            <input type="number" name="orange" id="orange" required>
+            <br><br>
+
+            <label for="balance">How much money do you have?:</label>
+            <input type="number" name="balance" id="balance" required>
+            <br><br>
+
+            <button type="submit">Submit</button>
+            <button type="reset">Reset</button>
+        </form>
+
+        <script src="index.js"></script>
+	</body>
+</html>
